@@ -1,0 +1,6 @@
+{
+  "name": "Waipuna Bakery",
+  "description": "Waipuna Bakery is a beloved neighbourhood bakery in Mount Wellington, Auckland, serving traditional hot pies, fresh cream doughnuts, filled rolls, and premium barista coffee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
